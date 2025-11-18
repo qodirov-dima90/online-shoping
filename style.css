@@ -6,6 +6,13 @@
 h1{
     text-align: center;
     padding: 30px;
+    color: gold;
+
+}
+p{
+    text-align: center;
+    color: red;
+    font-size: 20px;
 }
 .cards{
     width: 100%;
